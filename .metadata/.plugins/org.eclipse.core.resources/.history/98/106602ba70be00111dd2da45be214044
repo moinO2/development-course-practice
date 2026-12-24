@@ -1,0 +1,20 @@
+package com.example.JobPortal.Controller;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Controller;
+import org.springframework.web.bind.annotation.RequestMapping;
+
+import com.example.JobPortal.Model.JobPost;
+
+@Controller
+public class JobController {
+	
+
+	@RequestMapping("/")
+	public String home() {
+		JobPost jobPost= new JobPost();
+		System.out.println(jobPost.toString());
+		
+		return "home";
+	}
+}

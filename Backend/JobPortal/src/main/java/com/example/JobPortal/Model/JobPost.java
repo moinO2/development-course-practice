@@ -12,7 +12,7 @@ import java.util.List;
 @Component
 @NoArgsConstructor
 @AllArgsConstructor
-public class JobPost {
+public class JobPost{
 
     public int postId;
     public String postProfile;
